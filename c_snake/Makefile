@@ -1,0 +1,25 @@
+NAME = c_snake
+
+all: $(NAME)
+
+CC = cc
+CFLAGS = -Wall -Wextra -Werror
+DEPFLAGS = -MMD -MP
+
+SRC = main.c game.c
+
+OBJ = $(SRC:.c=.o)
+
+$(NAME): $(OBJ)
+	$(CC) $(CFLAGS) $(DEPFLAGS) $(OBJ) -o $(NAME)
+
+clean:
+	rm -f *.o *.d
+
+fclean: clean
+	rm -f $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re
+-include $(OBJ:.o=.d)

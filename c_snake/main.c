@@ -1,6 +1,7 @@
-#include <unistd.h>
+#include "game.h"
 
-int main()
+int main(void)
 {
-    write (1, "Hello World!", 13);
+    start_gamee();
+    return (0);
 }
