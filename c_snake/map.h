@@ -2,6 +2,7 @@
 # define MAP_H
 
 #include "player.h"
+#include <stdbool.h>
 
 typedef struct
 {
@@ -16,5 +17,8 @@ typedef struct
     int height;
     Food food;
 } Map;
+
+void    spawn_food(Map *map);
+bool    check_food_collision(Player *player, Map *map);
 
 #endif

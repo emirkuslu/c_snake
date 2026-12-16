@@ -22,4 +22,7 @@ typedef struct
     Direction direction; 
 } Player;
 
+void    move_player(Player *player);
+void    grow_player(Player *player);
+
 #endif

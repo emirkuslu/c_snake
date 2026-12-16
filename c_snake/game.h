@@ -13,5 +13,7 @@ typedef struct
 } Game;
 
 void    start_game(void);
+void    update_game(Game *game);
+void    cleanup_game(Game *game);
 
 #endif
