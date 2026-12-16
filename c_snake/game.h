@@ -2,6 +2,7 @@
 # define GAME_H
 
 #include "map.h"
+#include "player.h"
 #include <stdbool.h>
 
 typedef struct
