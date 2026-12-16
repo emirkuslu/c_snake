@@ -3,7 +3,7 @@ NAME = c_snake
 all: $(NAME)
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror -std=c99
 DEPFLAGS = -MMD -MP
 
 SRC = main.c game.c

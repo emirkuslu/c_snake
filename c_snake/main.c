@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    start_gamee();
+    start_game();
     return (0);
 }

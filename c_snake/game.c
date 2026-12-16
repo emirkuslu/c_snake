@@ -1,10 +1,10 @@
 #include "game.h"
 #include <unistd.h>
 
-void	start_gamee(void)
+void	start_game(void)
 {
 	int	i;
-	char	*str = "Game started!";
+	char	*str = "Game startede!";
 
 	i = 0;
 	while(str[i])
