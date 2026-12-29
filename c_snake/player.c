@@ -19,3 +19,9 @@ void    move_player(Player *player)
     else if (player->direction == LEFT)
         player->body[0].x--;
 }
+
+void    grow_player(Player *player)
+{
+    if (player->length < 100)
+        player->length++;
+}
