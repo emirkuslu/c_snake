@@ -1,4 +1,6 @@
 c_snake
 *.o
 *.d
+*.md
 header_test
+player_test.c

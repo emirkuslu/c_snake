@@ -1,20 +1,20 @@
 #ifndef GAME_H
 # define GAME_H
 
-#include "map.h"
-#include "player.h"
-#include <stdbool.h>
+# include "map.h"
+# include "player.h"
+# include <stdbool.h>
 
-typedef struct
+typedef	struct
 {
-    Map map;
-    Player player;
-    int score;
-    bool is_running;
+	Map		map;
+	Player	player;
+	int		score;
+	bool	is_running;
 } Game;
 
-void    start_game(void);
-void    update_game(Game *game);
-void    cleanup_game(Game *game);
+bool	start_game(Game *game);
+void	update_game(Game *game);
+void	cleanup_game(Game *game);
 
 #endif

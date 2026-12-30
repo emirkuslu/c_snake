@@ -1,7 +1,9 @@
 #include "game.h"
 
-int main(void)
+int	main(void)
 {
-    start_game();
-    return (0);
+	Game	game;
+
+	start_game(&game);
+	return (0);
 }

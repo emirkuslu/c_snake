@@ -6,7 +6,7 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror -std=c99
 DEPFLAGS = -MMD -MP
 
-SRC = main.c game.c
+SRC = main.c game.c player.c map.c input.c
 
 OBJ = $(SRC:.c=.o)
 
